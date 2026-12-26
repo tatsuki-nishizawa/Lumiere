@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport"content="width=device-width,initial-scale=1.0">
+    <title>Lumiere</title>
+     <link rel="icon" href="Lumiere_favicon.png"
+     <link href="https://fonts.googlepis.com/css2?family-Cormorant+Garamond:wght@500&family=Shippori+Mincho&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            background-color: #faf8f5;
+            color: #3a3a3a;
+            font-family: 'Shippori Minsho', serif;
+            text-align: center;
+        }
+        h1 {
+            font-size: 48px;
+            letter-spacing: 6px;
+            margin-top: 80px;
+        }
+        .catch {
+            color: #a8843c;
+            font-size: 18px;
+            letter-spacing: 2px;
+        }
+        section {
+            max-width: 700px;
+            margin: 80px auto;
+            padding: 0 20px;
+            line-height: 2;
+        }
+        h2 {
+            font-size: 24px;
+            letter-spacing: 4px;
+            color: #c9a86a;
+        }
+        .menu-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+        .menu-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 16px 8px;
+            border-bottom: 1px solid #e5ddd2;
+        }
+        .staff-list {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+        }
+        .staff-card {
+            background-color: #ffffff;
+            border: 1px solid #e5ddd2;
+            padding: 24px 16px;
+            width: 300px;
+        }
+        .staff-card h3 {
+            margin: 0 0 8px;
+            letter-spacing: 2px;
+        }
+        .staff-card p {
+            margin: 4px 0;
+            font-size: 11px;
+        }
+        .shop-info {
+            margin: 0 auto;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        .shop-info th,
+        .shop-info td {
+            padding: 12px 24px;
+            border-bottom: 1px solid #e5ddd2;
+        }
+        .shop-info th {
+            color: #c9a86a;
+            letter-spacing: 2px;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        nav {
+            padding: 24px;
+        }
+        nav a {
+            color: #3a3a3a;
+            text-decoration: none;
+            letter-spacing: 2px;
+            margin: 0 16px;
+            font-size: 14px;
+        }
+        nav a:hover {
+            color: #c9a86a;
+        } 
+        footer {
+            margin-top: 80px;
+            padding: 32px;
+            border-top: 1px solid #e5ddd2;
+            color: #999999;
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+        h1, h2, nav a {
+            font-family :'Cormorant Garamond', serif;
+        }
+        .hero {
+            background-image: linear-gradient(rgba(250, 248, 245, 0.7), rgba(250, 248, 245, 0.7)),url('hero.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 20px;
+        }
+        .news-item {
+            display: flex;
+            gap: 24px;
+            padding: 16px 0;
+            border-bottom: 1px solid #e5ddd2;
+            text-align: left;
+        }
+        .news-item span {
+            color: #c9a86a;
+            font-size: 14px;
+        }
+        .news-item p {
+            margin: 0;
+        }
+
+        .reserve-form {
+            max-width: 480px;
+            margin: 0 auto;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .reserve-form label {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            font-size: 14px;
+        }
+        .reserve-form input, .reserve-form select, .reserve-form textarea {
+            padding: 10px;
+            border: 1px solid #e5ddd2;
+            border-radius: 6px;
+            font-family: inherit;
+        }
+        .reserve-form button {
+            background-color: #c9a86a;
+            color: #ffffff;
+            border: none;
+            padding: 14px;
+            border-radius: 999px;
+            letter-spacing: 2px;
+            cursor: pointer;
+        }
+        .reserve-form button:hover {
+            background-color: #a8843c;
+        }
+        section {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s, transform 0.8s;
+        }
+        section.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 36px;
+            }
+        nav a {
+            margin: 0 8px;
+            font-size: 12px;
+            }
+        .staff-list {
+            flex-direction: column;
+            align-items: center;
+          }
+        }
+    </style>
+    </head>
+    <body>
+        <nav>
+            <a href="#cocept">CONCEPT</a>
+            <a href="#news">NEWS</a>
+            <a href="#menu">MENU</a>
+            <a href="#staff">STAFF</a>
+            <a href="#shop-info">SHOP INFO</a>
+            <a href="#access">ACCESS</a>
+        </nav>
+
+        <header class="hero">
+        <h1>Lumiere</h1>
+        <p class="catch">あなたらしい美しさを、日常に。</p>
+        </header>
+
+        <section id="concept">
+        <h2>CONCEPT</h2>
+        <p>流行に流されず、あなたに似合う形を。シンプルだからこそ、長く愛せる髪へ。</p>
+        </section>
+
+        <section id="news">
+            <h2>NEWS</h2>
+            <div class="news-item">
+                <span>2026.12.01</span>
+                <p>年末年始の営業について</p>
+            </div>
+
+            <div class="news-item">
+                <span>2026.11.15</span>
+                <p>ヘッドスパをはじめました。</p>
+            </div>
+
+            <div class="news-item">
+                <span>2026.10.01</span>
+                <p>Lumiere オープンしました</p>
+            </div>
+        </section>
+        
+        <section id="menu">
+            <h2>MENU</h2>
+            <ul class="menu-list">
+                <li><span>カット</span><span>￥5,500</span></li>
+                <li><span>カラー</span><span>￥7,700~</span></li>
+                <li><span>パーマ</span><span>￥8,800~</span></li>
+                <li><span>トリートメント</span><span>￥3,300~</span></li>
+                <li><span>ヘッドスパ</span><span>￥4,400</span></li>
+                <li><span>カット＋カラー</span><span>￥12,100</span></li>
+                <li><span>カット＋パーマ</span><span>￥15,500</span></li>
+                <li><span>前髪カット</span><span>￥3,000</span></li>
+                <li><span>キッズカット</span><span>￥4,500</span></li>
+            </ul>
+        </section>
+        <section id="staff">
+            <h2>STAFF</h2>
+            <div class="staff-list">
+                <div class="staff-card">
+                    <h3>佐藤 美咲</h3>
+                    <p>店長 / スタイリスト</p>
+                    <p>似合わせカットが得意です。</p>
+                </div>
+                <div class="staff-card">
+                    <h3>田中 健</h3>
+                    <p>スタイリスト</p>
+                    <p>カラーとパーマをお任せください。</p>
+                </div>
+                <div class="staff-card">
+                    <h3>鈴木 葵</h3>
+                    <p>アシスタント</p>
+                    <p>ヘッドスパで癒します。</p>
+                </div>
+            </div>
+        </section>
+        <section id="shop-info">
+            <h2>SHOP INFO</h2>
+            <table class="shop-info">
+                <tr><th>住所</th><td>東京都目黒区自由が丘1-2-3</td></tr>
+                <tr><th>営業時間</th><td>10:00~19:00</td></tr>
+                <tr><th>定休日</th><td>火曜日</td></tr>
+                <tr><th>電話</th><td>03-0000-0000</td></tr>
+            </table>
+        </section>
+
+        <section id="access">
+            <h2>ACCESS</h2>
+            <p>自由が丘駅から徒歩5分</p>
+            <p>東京都目黒区自由が丘1-2-3</p>
+            <p>お仕事でお越しの際は近隣のコインパーキングをご利用ください</p>
+        </section>
+
+        <section id="reserve"></section>
+        <h2>RESERVE</h2>
+        <form class="reserve-form">
+            <label>お名前
+                <input type="text" id="name" placeholder="山田　花子">
+            </label>
+            <label>ご希望メニュー
+                <select id="menu-select">
+                    <option>カット</option>
+                    <option>カラー</option>
+                    <option>パーマ</option>
+                    <option>トリートメント</option>
+                    <option>ヘッドスパ</option>
+                    <option>カット＋カラー</option>
+                    <option>カット＋パーマ</option>
+                    <option>前髪カット</option>
+                    <option>キッズカット</option>
+                </select>
+            </label>
+
+            <label>ご希望日
+                <input type="date" id="date">
+            </label>
+
+            <label>ご要望・伝えたいこと
+                <textarea id="message" rows="4"></textarea>
+            </label>
+
+            <button type="submit">予約する</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Lumiere</p>
+    </footer>
+
+    <script>
+        const form = document.querySelector('.reserve-form');
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const menu = document.getElementById('menu-select').value;
+            const date = document.getElementById('date').value;
+            const message = document.getElementById('message').value;
+            alert(name + '様,' + menu + 'を'　+ date + 'で受け付けました！\nご要望:' + message);
+        });
+
+        const sections = document.querySelectorAll('section');
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        });
+        sections.forEach(function(section){
+            observer.observe(section);
+        });
+    </script>]
+    </body>
+</html>
